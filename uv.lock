@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.11.*"
 resolution-markers = [
     "sys_platform == 'darwin'",
@@ -221,7 +221,7 @@ wheels = [
 
 [[package]]
 name = "autogluon"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "autogluon-core", extra = ["all"] },
@@ -230,14 +230,14 @@ dependencies = [
     { name = "autogluon-tabular", extra = ["all"] },
     { name = "autogluon-timeseries", extra = ["all"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/86/ce/f5769264c1384a6a200677dcd2a3d4805155c92b39163ab7d470114aa5b7/autogluon-1.6.3.tar.gz", hash = "sha256:d79e38fa73a12b91785c5755e4826a223d00e129d9443c3ef8fcf8138c79dcc6", size = 6187, upload-time = "2026-09-18T08:44:10.92Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4b/a0/58b992e3e1de439abf4c93567f2ac2df4e5182cdf779cdf5bf8f1da6ea46/autogluon-1.6.4.tar.gz", hash = "sha256:560cb6fb52a14e65342c86fe239f67388ee48d552bc4e52f6358610ce14edc6b", size = 6179, upload-time = "2026-12-16T12:31:39.158Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/23/2f/0178994d9dc683e67c3768c8074d0a323abe0605aea16a55ce789ebd2870/autogluon-1.6.3-py3-none-any.whl", hash = "sha256:e6e89e9ba06e0d487be8cd9039a34fde7fd9ac07414d64454895f5b04dc8f29a", size = 5347, upload-time = "2026-09-18T08:44:09.38Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/3f/495557c7b551f2931b99015a65c47076c1212f5a841628cb681643d61827/autogluon-1.6.4-py3-none-any.whl", hash = "sha256:840e19eca9e35e31f5c54aaeb065f69d317598fc2426fab12b62526337b9d694", size = 5344, upload-time = "2026-12-16T12:31:37.231Z" },
 ]
 
 [[package]]
 name = "autogluon-common"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "boto3" },
@@ -252,14 +252,14 @@ dependencies = [
     { name = "scikit-learn" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/2f/11fedc7db5b3479df1c67fb8f311cf7c50840c627c70f3447800817b6c1a/autogluon_common-1.6.3.tar.gz", hash = "sha256:ef0146a862464c20f8780239ca8ac39b401d110bd1fd41130f0c5445c4625e04", size = 80954, upload-time = "2026-09-18T08:43:49.414Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2b/45/0dc68bd1bac0746a394675e5d34122c41b3b9eef1f4d424e216cb5275cb3/autogluon_common-1.6.4.tar.gz", hash = "sha256:7541696dec836eced3beb5af521b006dddc0c600e46485fd93ea30dbcd254a02", size = 80941, upload-time = "2026-12-16T12:31:15.537Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/0f/8fd1183011c18844b247c1fbe345777619524161643462c4265e07dc322d/autogluon_common-1.6.3-py3-none-any.whl", hash = "sha256:140fdd669ad8c45e3c2a34e153f01261b6fa284ff277185dcbcee6a914d2e42e", size = 90708, upload-time = "2026-09-18T08:43:48.069Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/b2/7925de1035f66a06d76042ffdeddba8e0c648dbf6e2244a5820bea689e62/autogluon_common-1.6.4-py3-none-any.whl", hash = "sha256:54f830da9093ca50110b9e7ac6a09fb6c8389edabde270e9602157525fbf3efe", size = 90709, upload-time = "2026-12-16T12:31:13.458Z" },
 ]
 
 [[package]]
 name = "autogluon-core"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "autogluon-common" },
@@ -275,9 +275,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/89/8d/3343b392b83d17f410f5b6f7340339df5dfe1b4a00c73a2bb1bbade9fce0/autogluon_core-1.6.3.tar.gz", hash = "sha256:90d4f518e64a1bd2864dd85793846457953df7a69b6b179c637b39f5b21036ba", size = 220146, upload-time = "2026-09-18T08:43:53.354Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0c/7f/3d8b6bc088e2541dff6ab5ad162506aed3fc7dea8ada91e988998f2fe3a7/autogluon_core-1.6.4.tar.gz", hash = "sha256:2282319a7338df7f951f6e1037e69e4b044c23be05ba3ce909259c4ecffad93f", size = 220125, upload-time = "2026-12-16T12:31:19.963Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f0/cf/69c6543c65e7f5f3a43b6cef732c9b6c692e1500c47f621a29c25b89cf80/autogluon_core-1.6.3-py3-none-any.whl", hash = "sha256:74db0b6ce97a4bd7810d533331b0001794ef6b7b7bc498c7fc56dc32babc64d6", size = 248395, upload-time = "2026-09-18T08:43:51.152Z" },
+    { url = "https://files.pythonhosted.org/packages/98/8e/be1f6450d339ac5045dc48dc550b27ff9eb55b1932e2624da45a89cd8f1d/autogluon_core-1.6.4-py3-none-any.whl", hash = "sha256:2dfa28a16b31d7dfcbaf1d771d942ec1179ab11503f1f10cd1de59922a54d97e", size = 248392, upload-time = "2026-12-16T12:31:17.491Z" },
 ]
 
 [package.optional-dependencies]
@@ -298,7 +298,7 @@ raytune = [
 
 [[package]]
 name = "autogluon-features"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "autogluon-common" },
@@ -306,14 +306,14 @@ dependencies = [
     { name = "pandas" },
     { name = "scikit-learn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ab/6f/a7f80e9963a118334a102639ad6f47e4b3c1bf72b646f32a4b965419a171/autogluon_features-1.6.3.tar.gz", hash = "sha256:0c8d197073ed2a7f8555eb359e9ec198fcffaf599a9a254e09e8597efb16289e", size = 93012, upload-time = "2026-09-18T08:43:56.303Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/82/1b/7e6e35a293c89132431935ffa2ce5cd8ec3045dc3262f18d170c18ef687b/autogluon_features-1.6.4.tar.gz", hash = "sha256:1b654ab647cf25d283658df2eecaa6a903af3ba455ed34727684a2977d454be2", size = 93023, upload-time = "2026-12-16T12:31:22.938Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/99/27/f543b10e525c15f338a2a9ca2cad913955dca4430f786be786cf997f0396/autogluon_features-1.6.3-py3-none-any.whl", hash = "sha256:b9f4f5cb5162ab7f04930ddc1ab8e44191adec86ae468c51abecaffab95e9a3e", size = 112291, upload-time = "2026-09-18T08:43:55.046Z" },
+    { url = "https://files.pythonhosted.org/packages/70/2f/dc68620822382c923e10308bbf983a4b2db0d691b5a725eff654ae872bd7/autogluon_features-1.6.4-py3-none-any.whl", hash = "sha256:07b75f12b15719ff089db87508e26bae326c0425b1114b0d532dc4e375514d3b", size = 112289, upload-time = "2026-12-16T12:31:21.728Z" },
 ]
 
 [[package]]
 name = "autogluon-multimodal"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "accelerate" },
@@ -352,14 +352,14 @@ dependencies = [
     { name = "tqdm" },
     { name = "transformers", extra = ["sentencepiece"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/3d/6ec392359ead68fa2fa99c5e7f54915743b9590197abaf58aa96986e0377/autogluon_multimodal-1.6.3.tar.gz", hash = "sha256:a64ed687d71b80a8d3a7714a6d7827f4916a23a9eab22b8e6fcda29de37239cc", size = 365425, upload-time = "2026-09-18T08:44:04.141Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f8/47/a105c13cd7d2e46cb52088feb4483352fa48c2321fca280f3529335d34fa/autogluon_multimodal-1.6.4.tar.gz", hash = "sha256:485604583e2f4587b7add8fe56930d59bce5d459a9be4b9ae34fbaced6a96c51", size = 365409, upload-time = "2026-12-16T12:31:31.591Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ff/ef/bc842034c237fe6d33a22e72c88973c58c65cdfdcf28a1c6087d7f0e86f3/autogluon_multimodal-1.6.3-py3-none-any.whl", hash = "sha256:97d69abaee07ba59012938254056b73c7da24dc16a8936ff9f4b003871dfbbd6", size = 451406, upload-time = "2026-09-18T08:44:02.414Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/79/1c941698f69123dc8851a9d85743f4c11a0445284a604cd2eeb21fb0f7ae/autogluon_multimodal-1.6.4-py3-none-any.whl", hash = "sha256:ffbcaf194624bcc3d6195f8bdd67e060f4bca157a75f2e84f7ae5c4f6d5c8815", size = 451403, upload-time = "2026-12-16T12:31:29.061Z" },
 ]
 
 [[package]]
 name = "autogluon-tabular"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "autogluon-core" },
@@ -370,9 +370,9 @@ dependencies = [
     { name = "scikit-learn" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9e/74/63741857614f658fd37b6c3e98daffc3a37ed226b1024783c9fdab736e12/autogluon_tabular-1.6.3.tar.gz", hash = "sha256:606027382338fbf91af1c0672d4b0dce111f8bda0c6fe0d0d8ef3f24a6145b2b", size = 442867, upload-time = "2026-09-18T08:44:00.236Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/b2/055d0ed45a8dc79dd8da0633676b66bac635f35f226e0959f700e49fe9a5/autogluon_tabular-1.6.4.tar.gz", hash = "sha256:09cf9279e475d0c1c7a57c3151b8997c7d80fac305dd8743589c1a50d3763529", size = 442852, upload-time = "2026-12-16T12:31:26.839Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/86/007552ef0077e8fe45a38112fd0c7b67030f5a3576e9d270147169c1e9a8/autogluon_tabular-1.6.3-py3-none-any.whl", hash = "sha256:6511e7e3edf9a93bf7b214f2f6782c1e00f3755c2150f4863f031fd0b3f44895", size = 514811, upload-time = "2026-09-18T08:43:58.533Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/cf/253c2814211059164793754d15ea8909a39b0b7563965d8046fe20c57404/autogluon_tabular-1.6.4-py3-none-any.whl", hash = "sha256:f3fc6e4ee0baf16c1d7558b4c386ba540fb77669e0f9a3dedf58d213962b7746", size = 514809, upload-time = "2026-12-16T12:31:25.278Z" },
 ]
 
 [package.optional-dependencies]
@@ -406,7 +406,7 @@ xgboost = [
 
 [[package]]
 name = "autogluon-timeseries"
-version = "1.6.3"
+version = "1.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "accelerate" },
@@ -437,9 +437,9 @@ dependencies = [
     { name = "transformers", extra = ["sentencepiece"] },
     { name = "utilsforecast" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/a6/05d652b39cd049c976418f49cfacc005ff1aacb70b4e550b9395a311a9e1/autogluon_timeseries-1.6.3.tar.gz", hash = "sha256:4121f8f1f6e9401b53fdaa194531fe1b7f7d39f4d4ab27750fbd6ea497cefcf3", size = 228234, upload-time = "2026-09-18T08:44:07.927Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fb/2d/9d455a2252dc9fe2344e5aae0891cb864abad8531de4dadff13deb25a228/autogluon_timeseries-1.6.4.tar.gz", hash = "sha256:23e91b60c4b45967bc33dc6897ce0cdb75ecdb239b68e39984a45648781f9b9c", size = 228197, upload-time = "2026-12-16T12:31:35.756Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/41/5e/64049d68118b39d5efeb2694a0e6bebdf7a52608deeb2466b6fcefb8149d/autogluon_timeseries-1.6.3-py3-none-any.whl", hash = "sha256:8bcfaa7075d50507681fc5f7e0c3bb13503c94a6c63754992aa5f752654f6973", size = 274440, upload-time = "2026-09-18T08:44:06.087Z" },
+    { url = "https://files.pythonhosted.org/packages/37/58/ae69b156b54e7d30ea459916c3206c4b445ef3330c1e2baa6f32b39fbc60/autogluon_timeseries-1.6.4-py3-none-any.whl", hash = "sha256:5afb679ef2d3825d4e271c0c92bf581e1b98a2795807b0f9782013e2e3e418c9", size = 274437, upload-time = "2026-12-16T12:31:33.542Z" },
 ]
 
 [package.optional-dependencies]
@@ -2980,17 +2980,17 @@ wheels = [
 
 [[package]]
 name = "pyarrow"
-version = "24.0.0"
+version = "26.0.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/91/13/13e1069b351bdc3881266e11147ffccf687505dbb0ea74036237f5d454a5/pyarrow-24.0.0.tar.gz", hash = "sha256:85fe721a14dd823aca09127acbb06c3ca723efbd436c004f16bca601b04dcc83", size = 1180261, upload-time = "2026-04-21T10:51:25.837Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/5e/9cb2a56d5e293aab4e2fbecc5b0620d93227d66b8d5a63c554c31e1f80fe/pyarrow-26.0.1.tar.gz", hash = "sha256:93affcbd8a343e98dc19e9ec8fe17271ebf8fe98102d8b7454175074409f8b72", size = 1237985, upload-time = "2026-11-03T10:54:17.563Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/62/c9/a47ab7ece0d86cbe6678418a0fbd1ac4bb493b9184a3891dfa0e7f287ae0/pyarrow-24.0.0-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:b0e131f880cda8d04e076cee175a46fc0e8bc8b65c99c6c09dff6669335fde74", size = 35068898, upload-time = "2026-04-21T10:46:36.599Z" },
-    { url = "https://files.pythonhosted.org/packages/d1/bc/8db86617a9a58008acf8913d6fed68ea2a46acb6de928db28d724c891a68/pyarrow-24.0.0-cp311-cp311-macosx_12_0_x86_64.whl", hash = "sha256:1b2fe7f9a5566401a0ef2571f197eb92358925c1f0c8dba305d6e43ea0871bb3", size = 36679915, upload-time = "2026-04-21T10:46:42.602Z" },
-    { url = "https://files.pythonhosted.org/packages/eb/8e/fb178720400ef69db251eb4a9c3ccf4af269bc1feb5055529b8fc87170d1/pyarrow-24.0.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:0b3537c00fb8d384f15ac1e79b6eb6db04a16514c8c1d22e59a9b95c8ba42868", size = 45697931, upload-time = "2026-04-21T10:46:48.403Z" },
-    { url = "https://files.pythonhosted.org/packages/f3/27/99c42abe8e21b44f4917f62631f3aa31404882a2c41d8a4cd5c110e13d52/pyarrow-24.0.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:14e31a3c9e35f1ab6356c6378f6f72830e6d2d5f1791df3774a7b097d18a6a1e", size = 48837449, upload-time = "2026-04-21T10:46:55.329Z" },
-    { url = "https://files.pythonhosted.org/packages/36/b6/333749e2666e9032891125bf9c691146e92901bece62030ac1430e2e7c88/pyarrow-24.0.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:b7d9a514e73bc42711e6a35aaccf3587c520024fe0a25d830a1a8a27c15f4f57", size = 49395949, upload-time = "2026-04-21T10:47:01.869Z" },
-    { url = "https://files.pythonhosted.org/packages/17/25/c5201706a2dd374e8ba6ee3fd7a8c89fb7ffc16eed5217a91fd2bd7f7626/pyarrow-24.0.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:b196eb3f931862af3fa84c2a253514d859c08e0d8fe020e07be12e75a5a9780c", size = 51912986, upload-time = "2026-04-21T10:47:09.872Z" },
-    { url = "https://files.pythonhosted.org/packages/f8/d2/4d1bbba65320b21a49678d6fbdc6ff7c649251359fdcfc03568c4136231d/pyarrow-24.0.0-cp311-cp311-win_amd64.whl", hash = "sha256:35405aecb474e683fb36af650618fd5340ee5471fc65a21b36076a18bbc6c981", size = 27255371, upload-time = "2026-04-21T10:47:15.943Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/aa/459f3f5adebf6427a8bf1e976168f55793a3732ec1c6c6fe9e05a060b63b/pyarrow-26.0.1-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:9a62748f6b1f9f438706f0307acbb26e6a15010ea58f202c9d2725bc6eac0871", size = 37327168, upload-time = "2026-11-03T09:54:01.046Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/ed/29218597cb38aa9058dffda7906749df9e9da02b4c4da4e88dd8bcfa85eb/pyarrow-26.0.1-cp311-cp311-macosx_12_0_x86_64.whl", hash = "sha256:0187cbe6558cb158e148dd7b779f59cab6104163d148d808d04f293dc897b7ec", size = 39778863, upload-time = "2026-11-03T09:57:58.046Z" },
+    { url = "https://files.pythonhosted.org/packages/03/f9/44489f525c73cc469f23fd02c0a3009882a8dcf45d0d9fb6ca1bb84a53e2/pyarrow-26.0.1-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:22a96a225de107eb9acd1ad9a818198ca832df2a4c0952412f754a7ed2105a98", size = 51836882, upload-time = "2026-11-03T10:48:50.544Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/87/6bf528898ef82dc3e8d762cbec7b42ae127a543895cc78c5df26a1f497f5/pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:39cb0f2418282c24bea6ceda77b03e5a8f0a5766b63a8bf194d4e2a2c423548c", size = 55016622, upload-time = "2026-11-03T10:48:58.916Z" },
+    { url = "https://files.pythonhosted.org/packages/97/e8/3b4898693744efb5aa60a859774ee3874a2635b288f309f1afb78a698f38/pyarrow-26.0.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:24350194bc83f1fde74aa321b6b43cd78bfdbfe613a795a6b9145fd4beaf4827", size = 55452257, upload-time = "2026-11-03T10:49:05.872Z" },
+    { url = "https://files.pythonhosted.org/packages/86/96/bbeb5152a27406c65b80b72ecba4451fea18d549a5aea1fbb2c097d86b08/pyarrow-26.0.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:ed1e19bfaf79565b74e3b0a45a0ba6d05620e68d5a5b48a8193c2bbee7cf5484", size = 58605344, upload-time = "2026-11-03T10:49:14.145Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/aa/afb7321eaed5f65332aa691fcd892bf67d0289e2ba884c8ce592d3188a26/pyarrow-26.0.1-cp311-cp311-win_amd64.whl", hash = "sha256:5f681458e4fb81aefef50d3a8a432fe92f8480a87693616f9d95e95ceac8844c", size = 29034160, upload-time = "2026-11-03T10:49:19.45Z" },
 ]
 
 [[package]]
