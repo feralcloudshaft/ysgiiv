@@ -17,7 +17,7 @@ dependencies = [
     "vectorbt>=0.28.0",
     # vectorbt registers its plotly templates at import, and plotly 7.2.0 fails
     # on them ("Bad property path: scattermapbox"). vectorbt sets no upper bound.
-    "plotly<7",
+    "plotly<8",
     "ta>=0.11.0",
     "scipy>=1.15.3",
     # scikit-learn 1.8.0 raises LinAlgError where 1.7 warned on a class whose
